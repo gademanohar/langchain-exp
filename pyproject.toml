@@ -10,5 +10,7 @@ dependencies = [
     "langchain>=1.5.2",
     "langchain-ollama>=1.2.0",
     "langchain-openai>=1.8.5",
+    "langchain-pinecone>=0.2.13",
+    "pinecone>=6,<8",
     "python-dotenv>=1.2.4",
 ]
